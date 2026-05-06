@@ -1,0 +1,2856 @@
+[
+  {
+    "id": "perk-brand-verified",
+    "name": "Marca Verificada",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Perk",
+    "level": 2,
+    "price": 180,
+    "description": "Selo de confiança visual para fortalecer a percepção da marca.",
+    "effects": {
+      "reputation": 15,
+      "clients": 5
+    },
+    "unique": true,
+    "weeklyCost": 4,
+    "costType": "weekly"
+  },
+  {
+    "id": "perk-ai-consulting",
+    "name": "Consultoria de IA",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Perk",
+    "level": 2,
+    "price": 160,
+    "description": "Uso estratégico de IA para ideias, textos, organização e produtividade.",
+    "effects": {
+      "innovation": 18,
+      "productivity": 6,
+      "organization": 5
+    },
+    "unique": false,
+    "weeklyCost": 4,
+    "costType": "weekly"
+  },
+  {
+    "id": "perk-viral-campaign",
+    "name": "Campanha Viral",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Marketing",
+    "level": 3,
+    "price": 240,
+    "description": "Ação de divulgação com alto potencial de alcance e risco de demanda acima da capacidade.",
+    "effects": {
+      "clients": 25,
+      "reputation": 8,
+      "operationalRisk": 4
+    },
+    "unique": false,
+    "weeklyCost": 16,
+    "costType": "weekly"
+  },
+  {
+    "id": "perk-team-training",
+    "name": "Treinamento de Equipe",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Equipe",
+    "level": 2,
+    "price": 190,
+    "description": "Melhora o atendimento, reduz falhas e aumenta produtividade.",
+    "effects": {
+      "productivity": 15,
+      "reputation": 6,
+      "operationalRisk": -8
+    },
+    "unique": false,
+    "weeklyCost": 15,
+    "costType": "weekly"
+  },
+  {
+    "id": "perk-management-system",
+    "name": "Gestão Organizada",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Tecnologia",
+    "level": 2,
+    "price": 170,
+    "description": "Padronização de controles, registros e processos internos.",
+    "effects": {
+      "organization": 20,
+      "operationalRisk": -10
+    },
+    "unique": true,
+    "weeklyCost": 6,
+    "costType": "weekly"
+  },
+  {
+    "id": "perk-social-media-kit",
+    "name": "Kit de Redes Sociais",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Marketing",
+    "level": 1,
+    "price": 90,
+    "description": "Pacote básico de posts, identidade visual e comunicação digital.",
+    "effects": {
+      "clients": 8,
+      "reputation": 6
+    },
+    "unique": false,
+    "weeklyCost": 3,
+    "costType": "weekly"
+  },
+  {
+    "id": "fixlab-chave-precisao",
+    "name": "Kit de Chaves de Precisão",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Equipamentos",
+    "level": 1,
+    "price": 70,
+    "description": "Ferramentas essenciais para abrir celulares, notebooks e eletrônicos pequenos.",
+    "effects": {
+      "productivity": 8,
+      "operationalRisk": -3
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly"
+  },
+  {
+    "id": "fixlab-multimetro-basic",
+    "name": "Multímetro Digital Básico",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Equipamentos",
+    "level": 1,
+    "price": 90,
+    "description": "Equipamento inicial para testes elétricos e diagnósticos simples.",
+    "effects": {
+      "productivity": 10,
+      "organization": 4,
+      "operationalRisk": -5
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly"
+  },
+  {
+    "id": "fixlab-conectores-carga",
+    "name": "Lote de Conectores de Carga",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 60,
+    "description": "Peças recorrentes para manutenção de celulares e eletrônicos.",
+    "effects": {
+      "stock": 12,
+      "clients": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "fixlab-baterias-genericas",
+    "name": "Baterias Genéricas para Celular",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 80,
+    "description": "Itens de reposição para reparos comuns.",
+    "effects": {
+      "stock": 15,
+      "clients": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "fixlab-cabos-testes",
+    "name": "Cabos e Adaptadores de Teste",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 45,
+    "description": "Acessórios usados em testes rápidos e atendimento técnico.",
+    "effects": {
+      "stock": 8,
+      "productivity": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "fixlab-os-basico",
+    "name": "Sistema Básico de Ordem de Serviço",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Tecnologia",
+    "level": 1,
+    "price": 120,
+    "description": "Controle de clientes, reparos, garantias e histórico de atendimento.",
+    "effects": {
+      "organization": 16,
+      "productivity": 8,
+      "operationalRisk": -7
+    },
+    "unique": true,
+    "weeklyCost": 2,
+    "costType": "weekly"
+  },
+  {
+    "id": "fixlab-estacao-solda",
+    "name": "Estação de Solda Simples",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Equipamentos",
+    "level": 2,
+    "price": 160,
+    "description": "Permite reparos eletrônicos mais avançados.",
+    "effects": {
+      "productivity": 14,
+      "stock": 5,
+      "operationalRisk": -4
+    },
+    "unique": true,
+    "weeklyCost": 4,
+    "costType": "weekly"
+  },
+  {
+    "id": "fixlab-fonte-assimetrica",
+    "name": "Fonte Assimétrica de Bancada",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Equipamentos",
+    "level": 2,
+    "price": 180,
+    "description": "Ajuda em diagnósticos técnicos e testes controlados de alimentação.",
+    "effects": {
+      "productivity": 16,
+      "organization": 8,
+      "operationalRisk": -10
+    },
+    "unique": true,
+    "weeklyCost": 4,
+    "costType": "weekly"
+  },
+  {
+    "id": "fixlab-tecnico-junior",
+    "name": "Técnico Júnior",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Equipe",
+    "level": 2,
+    "price": 170,
+    "description": "Aumenta a capacidade de atendimento da empresa.",
+    "effects": {
+      "productivity": 18,
+      "clients": 5,
+      "operationalRisk": -2
+    },
+    "unique": false,
+    "weeklyCost": 15,
+    "costType": "weekly"
+  },
+  {
+    "id": "fixlab-atendente",
+    "name": "Atendente de Recepção",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Equipe",
+    "level": 1,
+    "price": 100,
+    "description": "Melhora triagem, contato com clientes e organização de entrada.",
+    "effects": {
+      "organization": 10,
+      "reputation": 5,
+      "clients": 4
+    },
+    "unique": false,
+    "weeklyCost": 5,
+    "costType": "weekly"
+  },
+  {
+    "id": "fixlab-campanha-reparo",
+    "name": "Campanha Conserto Rápido",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Marketing",
+    "level": 1,
+    "price": 80,
+    "description": "Divulgação local para manutenção rápida de celulares e eletrônicos.",
+    "effects": {
+      "clients": 12,
+      "reputation": 3
+    },
+    "unique": false,
+    "weeklyCost": 3,
+    "costType": "weekly"
+  },
+  {
+    "id": "fixlab-microscopio",
+    "name": "Microscópio Eletrônico de Bancada",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Equipamentos",
+    "level": 3,
+    "price": 260,
+    "description": "Eleva o nível técnico para reparos finos em placas.",
+    "effects": {
+      "productivity": 24,
+      "reputation": 12,
+      "operationalRisk": -8
+    },
+    "unique": true,
+    "weeklyCost": 8,
+    "costType": "weekly"
+  },
+  {
+    "id": "fixlab-estacao-retrabalho",
+    "name": "Estação de Retrabalho Profissional",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Equipamentos",
+    "level": 3,
+    "price": 300,
+    "description": "Permite retrabalho em componentes SMD e reparos mais complexos.",
+    "effects": {
+      "productivity": 28,
+      "reputation": 14,
+      "operationalRisk": -6
+    },
+    "unique": true,
+    "weeklyCost": 8,
+    "costType": "weekly"
+  },
+  {
+    "id": "fixlab-lab-diagnostico",
+    "name": "Laboratório Avançado de Diagnóstico",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Estrutura",
+    "level": 4,
+    "price": 480,
+    "description": "Estrutura premium para diagnósticos complexos e alto volume de reparos.",
+    "effects": {
+      "productivity": 35,
+      "reputation": 25,
+      "organization": 15,
+      "operationalRisk": -15
+    },
+    "unique": true,
+    "weeklyCost": 29,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-bmw-320i",
+    "name": "BMW 320i — Unidade Comercial",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Portfólio",
+    "level": 1,
+    "price": 170,
+    "description": "Modelo premium de entrada para exposição e negociação.",
+    "effects": {
+      "stock": 12,
+      "reputation": 5,
+      "clients": 4
+    },
+    "unique": false,
+    "weeklyCost": 5,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-audi-a4",
+    "name": "Audi A4 — Unidade Comercial",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Portfólio",
+    "level": 1,
+    "price": 170,
+    "description": "Sedã premium para clientes que buscam conforto e tecnologia.",
+    "effects": {
+      "stock": 12,
+      "reputation": 5,
+      "clients": 4
+    },
+    "unique": false,
+    "weeklyCost": 5,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-mercedes-c200",
+    "name": "Mercedes-Benz C200 — Unidade Comercial",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Portfólio",
+    "level": 2,
+    "price": 210,
+    "description": "Modelo executivo de alto valor percebido.",
+    "effects": {
+      "stock": 14,
+      "reputation": 8,
+      "clients": 4
+    },
+    "unique": false,
+    "weeklyCost": 8,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-bmw-m4",
+    "name": "BMW M4 — Unidade Comercial",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Portfólio",
+    "level": 3,
+    "price": 330,
+    "description": "Modelo esportivo para elevar imagem de performance da loja.",
+    "effects": {
+      "stock": 16,
+      "reputation": 18,
+      "clients": 6
+    },
+    "unique": false,
+    "weeklyCost": 16,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-porsche-911",
+    "name": "Porsche 911 — Unidade Comercial",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Portfólio",
+    "level": 3,
+    "price": 380,
+    "description": "Ícone esportivo para atrair clientes de alto padrão.",
+    "effects": {
+      "stock": 18,
+      "reputation": 22,
+      "clients": 8
+    },
+    "unique": false,
+    "weeklyCost": 19,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-ferrari-roma",
+    "name": "Ferrari Roma — Contrato de Exposição",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Portfólio",
+    "level": 4,
+    "price": 520,
+    "description": "Modelo de altíssimo impacto para reputação e valor de mercado.",
+    "effects": {
+      "stock": 20,
+      "reputation": 35,
+      "clients": 12,
+      "operationalRisk": 5
+    },
+    "unique": false,
+    "weeklyCost": 31,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-lamborghini-huracan",
+    "name": "Lamborghini Huracán — Contrato de Exposição",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Portfólio",
+    "level": 4,
+    "price": 540,
+    "description": "Superesportivo com alto poder de atração e alto custo de operação.",
+    "effects": {
+      "stock": 20,
+      "reputation": 38,
+      "clients": 12,
+      "operationalRisk": 7
+    },
+    "unique": false,
+    "weeklyCost": 32,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-showroom-basic",
+    "name": "Showroom Básico",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Estrutura",
+    "level": 1,
+    "price": 200,
+    "description": "Espaço inicial para exposição organizada dos veículos.",
+    "effects": {
+      "reputation": 12,
+      "organization": 8,
+      "clients": 5
+    },
+    "unique": true,
+    "weeklyCost": 6,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-area-vip",
+    "name": "Área VIP de Atendimento",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Estrutura",
+    "level": 2,
+    "price": 180,
+    "description": "Ambiente de negociação premium para clientes exigentes.",
+    "effects": {
+      "reputation": 18,
+      "clients": 6
+    },
+    "unique": true,
+    "weeklyCost": 7,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-crm-premium",
+    "name": "CRM de Clientes Premium",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Tecnologia",
+    "level": 2,
+    "price": 150,
+    "description": "Controle de contatos, preferências e histórico de clientes de alto padrão.",
+    "effects": {
+      "organization": 18,
+      "clients": 8,
+      "productivity": 5
+    },
+    "unique": true,
+    "weeklyCost": 6,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-catalogo-interativo",
+    "name": "Catálogo Digital Interativo",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Tecnologia",
+    "level": 2,
+    "price": 130,
+    "description": "Catálogo com categorias de esportividade, conforto e tecnologia.",
+    "effects": {
+      "innovation": 15,
+      "reputation": 8,
+      "clients": 7
+    },
+    "unique": true,
+    "weeklyCost": 6,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-consultor-premium",
+    "name": "Consultor de Vendas Premium",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Equipe",
+    "level": 2,
+    "price": 170,
+    "description": "Especialista em atendimento consultivo para carros de luxo.",
+    "effects": {
+      "productivity": 12,
+      "clients": 8,
+      "reputation": 6
+    },
+    "unique": false,
+    "weeklyCost": 15,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-video-cinematic",
+    "name": "Vídeo Cinematográfico de Veículos",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Marketing",
+    "level": 3,
+    "price": 220,
+    "description": "Campanha visual para destacar luxo, conforto e performance.",
+    "effects": {
+      "reputation": 18,
+      "clients": 14,
+      "innovation": 5
+    },
+    "unique": false,
+    "weeklyCost": 16,
+    "costType": "weekly"
+  },
+  {
+    "id": "luxdrive-evento-teste-drive",
+    "name": "Evento Test Drive VIP",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Marketing",
+    "level": 3,
+    "price": 260,
+    "description": "Evento de experiência para clientes selecionados.",
+    "effects": {
+      "clients": 20,
+      "reputation": 16,
+      "operationalRisk": 4
+    },
+    "unique": false,
+    "weeklyCost": 16,
+    "costType": "weekly"
+  },
+  {
+    "id": "atelie-caixas-decorativas",
+    "name": "Caixas Decorativas",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 50,
+    "description": "Base para montar presentes personalizados.",
+    "effects": {
+      "stock": 10,
+      "reputation": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "atelie-lacos-fitas",
+    "name": "Laços e Fitas Premium",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 40,
+    "description": "Materiais para acabamento delicado e elegante.",
+    "effects": {
+      "stock": 8,
+      "reputation": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "atelie-papel-especial",
+    "name": "Papel Especial e Cartões",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 45,
+    "description": "Materiais para embalagens e mensagens personalizadas.",
+    "effects": {
+      "stock": 8,
+      "organization": 3,
+      "reputation": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "atelie-cestas-afetivas",
+    "name": "Produtos para Cestas Afetivas",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 90,
+    "description": "Itens para composição de cestas de presente.",
+    "effects": {
+      "stock": 15,
+      "clients": 5
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "atelie-mesa-montagem",
+    "name": "Mesa de Montagem Artesanal",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Equipamentos",
+    "level": 1,
+    "price": 80,
+    "description": "Espaço adequado para montagem dos presentes.",
+    "effects": {
+      "productivity": 8,
+      "organization": 5
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly"
+  },
+  {
+    "id": "atelie-impressora",
+    "name": "Impressora para Cartões Personalizados",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Equipamentos",
+    "level": 2,
+    "price": 130,
+    "description": "Permite criar cartões, etiquetas e personalizações simples.",
+    "effects": {
+      "productivity": 12,
+      "innovation": 8,
+      "reputation": 5
+    },
+    "unique": true,
+    "weeklyCost": 4,
+    "costType": "weekly"
+  },
+  {
+    "id": "atelie-kit-corte",
+    "name": "Kit de Corte e Acabamento",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Equipamentos",
+    "level": 1,
+    "price": 70,
+    "description": "Ferramentas para acabamento manual e montagem dos kits.",
+    "effects": {
+      "productivity": 8,
+      "reputation": 4
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly"
+  },
+  {
+    "id": "atelie-catalogo-digital",
+    "name": "Catálogo Digital de Presentes",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Tecnologia",
+    "level": 1,
+    "price": 90,
+    "description": "Facilita vendas e apresentação de opções para clientes.",
+    "effects": {
+      "clients": 10,
+      "organization": 8,
+      "innovation": 5
+    },
+    "unique": true,
+    "weeklyCost": 2,
+    "costType": "weekly"
+  },
+  {
+    "id": "atelie-sistema-pedidos",
+    "name": "Sistema de Pedidos Personalizados",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Tecnologia",
+    "level": 2,
+    "price": 140,
+    "description": "Organiza detalhes de personalização, prazos e entregas.",
+    "effects": {
+      "organization": 18,
+      "productivity": 8,
+      "operationalRisk": -8
+    },
+    "unique": true,
+    "weeklyCost": 6,
+    "costType": "weekly"
+  },
+  {
+    "id": "atelie-designer",
+    "name": "Designer Visual Freelancer",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Equipe",
+    "level": 2,
+    "price": 150,
+    "description": "Melhora a identidade visual dos presentes e campanhas.",
+    "effects": {
+      "reputation": 15,
+      "innovation": 8
+    },
+    "unique": false,
+    "weeklyCost": 15,
+    "costType": "weekly"
+  },
+  {
+    "id": "atelie-artesa",
+    "name": "Artesã de Produção",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Equipe",
+    "level": 2,
+    "price": 140,
+    "description": "Aumenta a capacidade de montagem e acabamento.",
+    "effects": {
+      "productivity": 16,
+      "stock": 5
+    },
+    "unique": false,
+    "weeklyCost": 15,
+    "costType": "weekly"
+  },
+  {
+    "id": "atelie-campanha-datas",
+    "name": "Campanha de Datas Comemorativas",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Marketing",
+    "level": 2,
+    "price": 130,
+    "description": "Divulgação voltada a Dia das Mães, Namorados, Natal e aniversários.",
+    "effects": {
+      "clients": 18,
+      "reputation": 8,
+      "operationalRisk": 2
+    },
+    "unique": false,
+    "weeklyCost": 8,
+    "costType": "weekly"
+  },
+  {
+    "id": "atelie-embalagem-premium",
+    "name": "Linha de Embalagens Premium",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Estoque",
+    "level": 3,
+    "price": 230,
+    "description": "Embalagens de alto padrão para aumentar valor percebido.",
+    "effects": {
+      "stock": 18,
+      "reputation": 20,
+      "clients": 6
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "atelie-estudio-fotos",
+    "name": "Mini Estúdio para Fotos de Produtos",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Equipamentos",
+    "level": 3,
+    "price": 250,
+    "description": "Melhora divulgação, catálogo e presença digital.",
+    "effects": {
+      "innovation": 18,
+      "reputation": 15,
+      "clients": 10
+    },
+    "unique": true,
+    "weeklyCost": 8,
+    "costType": "weekly"
+  },
+  {
+    "id": "gamer-gabinete",
+    "name": "Gabinete Gamer RGB",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 80,
+    "description": "Gabinete para montagem de PCs gamer de entrada.",
+    "effects": {
+      "stock": 10,
+      "clients": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "gamer-fonte",
+    "name": "Fonte 650W 80 Plus",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 75,
+    "description": "Fonte confiável para builds intermediárias.",
+    "effects": {
+      "stock": 10,
+      "reputation": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "gamer-ram",
+    "name": "Memória RAM 16GB DDR4",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 80,
+    "description": "Componente básico para setups gamer acessíveis.",
+    "effects": {
+      "stock": 10,
+      "clients": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "gamer-ssd",
+    "name": "SSD NVMe 1TB",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 85,
+    "description": "Armazenamento rápido para computadores gamer.",
+    "effects": {
+      "stock": 10,
+      "reputation": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "gamer-ryzen5",
+    "name": "AMD Ryzen 5 — Unidade para Build",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Estoque",
+    "level": 2,
+    "price": 150,
+    "description": "Processador para builds gamer de ótimo custo-benefício.",
+    "effects": {
+      "stock": 14,
+      "clients": 5,
+      "reputation": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "gamer-i5",
+    "name": "Intel Core i5 — Unidade para Build",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Estoque",
+    "level": 2,
+    "price": 150,
+    "description": "Processador versátil para máquinas gamer e produtividade.",
+    "effects": {
+      "stock": 14,
+      "clients": 5,
+      "reputation": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "gamer-rtx4060",
+    "name": "NVIDIA RTX 4060 — Unidade para Build",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Estoque",
+    "level": 2,
+    "price": 210,
+    "description": "Placa de vídeo para builds gamer intermediárias.",
+    "effects": {
+      "stock": 16,
+      "reputation": 8,
+      "clients": 7
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "gamer-rtx4070",
+    "name": "NVIDIA RTX 4070 — Unidade para Build",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Estoque",
+    "level": 3,
+    "price": 330,
+    "description": "Placa de vídeo para builds de alta performance.",
+    "effects": {
+      "stock": 18,
+      "reputation": 15,
+      "clients": 9
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "gamer-rtx4090",
+    "name": "NVIDIA RTX 4090 — Unidade Premium",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Estoque",
+    "level": 4,
+    "price": 520,
+    "description": "Produto de alto impacto para builds extremas.",
+    "effects": {
+      "stock": 20,
+      "reputation": 30,
+      "clients": 10,
+      "operationalRisk": 5
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "gamer-bancada",
+    "name": "Bancada de Montagem",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Equipamentos",
+    "level": 1,
+    "price": 120,
+    "description": "Estrutura organizada para montagem e testes de computadores.",
+    "effects": {
+      "productivity": 12,
+      "organization": 8,
+      "operationalRisk": -5
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly"
+  },
+  {
+    "id": "gamer-kit-ferramentas",
+    "name": "Kit de Ferramentas para PC",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Equipamentos",
+    "level": 1,
+    "price": 70,
+    "description": "Ferramentas básicas para montagem segura.",
+    "effects": {
+      "productivity": 8,
+      "operationalRisk": -4
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly"
+  },
+  {
+    "id": "gamer-sistema-orcamento",
+    "name": "Sistema de Orçamento Personalizado",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Tecnologia",
+    "level": 2,
+    "price": 140,
+    "description": "Ajuda a montar configurações por orçamento, jogo e desempenho desejado.",
+    "effects": {
+      "organization": 18,
+      "innovation": 10,
+      "clients": 6
+    },
+    "unique": true,
+    "weeklyCost": 6,
+    "costType": "weekly"
+  },
+  {
+    "id": "gamer-catalogo-builds",
+    "name": "Catálogo de Builds Gamer",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Tecnologia",
+    "level": 1,
+    "price": 100,
+    "description": "Lista de computadores por nível: entrada, intermediário e extremo.",
+    "effects": {
+      "organization": 10,
+      "clients": 8,
+      "reputation": 5
+    },
+    "unique": true,
+    "weeklyCost": 2,
+    "costType": "weekly"
+  },
+  {
+    "id": "gamer-montador",
+    "name": "Montador de PCs",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Equipe",
+    "level": 2,
+    "price": 160,
+    "description": "Aumenta capacidade de montagem e reduz atrasos.",
+    "effects": {
+      "productivity": 18,
+      "operationalRisk": -5
+    },
+    "unique": false,
+    "weeklyCost": 15,
+    "costType": "weekly"
+  },
+  {
+    "id": "gamer-campanha-setup",
+    "name": "Campanha Setup dos Sonhos",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Marketing",
+    "level": 2,
+    "price": 140,
+    "description": "Campanha para atrair clientes interessados em montar seu primeiro PC gamer.",
+    "effects": {
+      "clients": 18,
+      "reputation": 8
+    },
+    "unique": false,
+    "weeklyCost": 8,
+    "costType": "weekly"
+  },
+  {
+    "id": "dougnuts-farinha-acucar",
+    "name": "Insumos Base — Farinha, Açúcar e Fermento",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 55,
+    "description": "Base de produção dos donuts, sonhos e pães doces.",
+    "effects": {
+      "stock": 12,
+      "productivity": 2
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "dougnuts-chocolate",
+    "name": "Chocolate e Coberturas",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 85,
+    "description": "Coberturas essenciais para variedade e apelo visual.",
+    "effects": {
+      "stock": 14,
+      "reputation": 4,
+      "clients": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "dougnuts-pistache",
+    "name": "Pistache e Toppings Premium",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Estoque",
+    "level": 2,
+    "price": 110,
+    "description": "Ingredientes premium para sabores de maior valor percebido.",
+    "effects": {
+      "stock": 12,
+      "reputation": 10,
+      "clients": 5
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "dougnuts-creme",
+    "name": "Creme de Confeiteiro e Recheios",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 70,
+    "description": "Recheios para donuts, sonhos e pães doces.",
+    "effects": {
+      "stock": 12,
+      "clients": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "dougnuts-embalagens",
+    "name": "Embalagens Personalizadas",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 80,
+    "description": "Caixas e sacolas com identidade visual da marca.",
+    "effects": {
+      "reputation": 8,
+      "stock": 6,
+      "clients": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "dougnuts-cafe-bebidas",
+    "name": "Café e Bebidas",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Estoque",
+    "level": 1,
+    "price": 65,
+    "description": "Itens para café coado, expresso, água e refrigerantes.",
+    "effects": {
+      "stock": 10,
+      "clients": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none"
+  },
+  {
+    "id": "dougnuts-balcao",
+    "name": "Balcão Expositor",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Equipamentos",
+    "level": 2,
+    "price": 170,
+    "description": "Expositor para organizar donuts, sonhos e doces no atendimento.",
+    "effects": {
+      "reputation": 12,
+      "productivity": 8,
+      "stock": 5
+    },
+    "unique": true,
+    "weeklyCost": 4,
+    "costType": "weekly"
+  },
+  {
+    "id": "dougnuts-maquina-cafe",
+    "name": "Máquina de Café Expresso",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Equipamentos",
+    "level": 2,
+    "price": 190,
+    "description": "Amplia oferta de bebidas e reforça a experiência de cafeteria.",
+    "effects": {
+      "clients": 8,
+      "reputation": 10,
+      "productivity": 5
+    },
+    "unique": true,
+    "weeklyCost": 4,
+    "costType": "weekly"
+  },
+  {
+    "id": "dougnuts-forno",
+    "name": "Forno de Produção Artesanal",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Equipamentos",
+    "level": 3,
+    "price": 280,
+    "description": "Aumenta capacidade de produção artesanal.",
+    "effects": {
+      "productivity": 24,
+      "stock": 12,
+      "operationalRisk": -4
+    },
+    "unique": true,
+    "weeklyCost": 8,
+    "costType": "weekly"
+  },
+  {
+    "id": "dougnuts-cardapio-digital",
+    "name": "Cardápio Digital",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Tecnologia",
+    "level": 1,
+    "price": 90,
+    "description": "Facilita visualização de produtos, sabores e preços.",
+    "effects": {
+      "innovation": 8,
+      "clients": 8,
+      "organization": 6
+    },
+    "unique": true,
+    "weeklyCost": 2,
+    "costType": "weekly"
+  },
+  {
+    "id": "dougnuts-delivery",
+    "name": "Sistema de Delivery",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Tecnologia",
+    "level": 2,
+    "price": 150,
+    "description": "Permite receber pedidos e expandir atendimento fora da loja.",
+    "effects": {
+      "clients": 18,
+      "innovation": 10,
+      "operationalRisk": 3
+    },
+    "unique": true,
+    "weeklyCost": 6,
+    "costType": "weekly"
+  },
+  {
+    "id": "dougnuts-confeiteiro",
+    "name": "Confeiteiro Artesanal",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Equipe",
+    "level": 2,
+    "price": 160,
+    "description": "Melhora produção, variedade e qualidade dos produtos.",
+    "effects": {
+      "productivity": 18,
+      "reputation": 8,
+      "stock": 5
+    },
+    "unique": false,
+    "weeklyCost": 15,
+    "costType": "weekly"
+  },
+  {
+    "id": "dougnuts-barista",
+    "name": "Barista",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Equipe",
+    "level": 2,
+    "price": 130,
+    "description": "Aprimora atendimento e experiência com cafés.",
+    "effects": {
+      "productivity": 10,
+      "reputation": 8,
+      "clients": 5
+    },
+    "unique": false,
+    "weeklyCost": 15,
+    "costType": "weekly"
+  },
+  {
+    "id": "dougnuts-campanha-inauguracao",
+    "name": "Campanha de Inauguração",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Marketing",
+    "level": 1,
+    "price": 120,
+    "description": "Divulgação inicial para atrair primeiros clientes.",
+    "effects": {
+      "clients": 18,
+      "reputation": 6
+    },
+    "unique": false,
+    "weeklyCost": 3,
+    "costType": "weekly"
+  },
+  {
+    "id": "dougnuts-vitrine-instagramavel",
+    "name": "Vitrine Instagramável",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Estrutura",
+    "level": 3,
+    "price": 260,
+    "description": "Espaço visual para fotos, divulgação e experiência de loja.",
+    "effects": {
+      "reputation": 20,
+      "clients": 15,
+      "innovation": 8
+    },
+    "unique": true,
+    "weeklyCost": 13,
+    "costType": "weekly"
+  },
+  {
+    "id": "global-identidade-visual-pro",
+    "name": "Identidade Visual Profissional",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Marketing",
+    "level": 1,
+    "price": 120,
+    "description": "Pacote de identidade visual com logo, cores, tipografia e aplicação básica da marca.",
+    "effects": {
+      "reputation": 10,
+      "innovation": 4,
+      "organization": 4
+    },
+    "unique": true,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "permanent_upgrade",
+    "function": "Branding"
+  },
+  {
+    "id": "global-whatsapp-business",
+    "name": "WhatsApp Business Configurado",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Atendimento",
+    "level": 1,
+    "price": 60,
+    "description": "Canal de atendimento com catálogo, mensagem automática e organização de contatos.",
+    "effects": {
+      "clients": 5,
+      "organization": 6,
+      "productivity": 3
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Atendimento"
+  },
+  {
+    "id": "global-sistema-pedidos",
+    "name": "Sistema de Pedidos Simples",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Software",
+    "level": 1,
+    "price": 110,
+    "description": "Controle básico para registrar pedidos, prazos, clientes e status de entrega.",
+    "effects": {
+      "organization": 12,
+      "productivity": 5,
+      "operationalRisk": -4
+    },
+    "unique": true,
+    "weeklyCost": 2,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Gestão"
+  },
+  {
+    "id": "global-kit-redes-sociais-plus",
+    "name": "Kit de Redes Sociais Plus",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Marketing",
+    "level": 1,
+    "price": 95,
+    "description": "Pacote de posts, stories, destaques e bio para melhorar a presença digital.",
+    "effects": {
+      "clients": 8,
+      "reputation": 5,
+      "innovation": 3
+    },
+    "unique": false,
+    "weeklyCost": 3,
+    "costType": "weekly",
+    "purchaseType": "consumable",
+    "function": "Divulgação"
+  },
+  {
+    "id": "global-uniforme-equipe",
+    "name": "Uniforme da Equipe",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Equipe",
+    "level": 1,
+    "price": 85,
+    "description": "Uniforme simples para padronizar atendimento e reforçar profissionalismo.",
+    "effects": {
+      "reputation": 5,
+      "organization": 4
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Imagem"
+  },
+  {
+    "id": "global-balcao-atendimento",
+    "name": "Balcão de Atendimento",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Mobiliário",
+    "level": 1,
+    "price": 130,
+    "description": "Estrutura inicial para recepção, vendas e organização de atendimento.",
+    "effects": {
+      "organization": 8,
+      "productivity": 4,
+      "reputation": 4
+    },
+    "unique": true,
+    "weeklyCost": 2,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Estrutura"
+  },
+  {
+    "id": "global-iluminacao-loja",
+    "name": "Iluminação da Loja",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Decoração",
+    "level": 1,
+    "price": 90,
+    "description": "Iluminação melhorada para valorizar produtos e experiência do cliente.",
+    "effects": {
+      "reputation": 7,
+      "clients": 4
+    },
+    "unique": true,
+    "weeklyCost": 2,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Experiência do cliente"
+  },
+  {
+    "id": "global-camera-seguranca",
+    "name": "Câmera de Segurança",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Segurança",
+    "level": 1,
+    "price": 100,
+    "description": "Câmera básica para aumentar controle e reduzir risco operacional.",
+    "effects": {
+      "operationalRisk": -8,
+      "organization": 3
+    },
+    "unique": true,
+    "weeklyCost": 2,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Segurança"
+  },
+  {
+    "id": "global-computador-admin",
+    "name": "Computador Administrativo",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Tecnologia",
+    "level": 1,
+    "price": 150,
+    "description": "Computador para gestão de planilhas, estoque, pedidos e comunicação.",
+    "effects": {
+      "productivity": 8,
+      "organization": 8,
+      "innovation": 3
+    },
+    "unique": true,
+    "weeklyCost": 2,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Gestão"
+  },
+  {
+    "id": "global-sistema-caixa",
+    "name": "Sistema de Caixa",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Software",
+    "level": 1,
+    "price": 125,
+    "description": "Sistema simples para registrar vendas, entradas, saídas e fechamento diário.",
+    "effects": {
+      "organization": 14,
+      "productivity": 4,
+      "operationalRisk": -5
+    },
+    "unique": true,
+    "weeklyCost": 3,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Financeiro"
+  },
+  {
+    "id": "global-treinamento-atendimento",
+    "name": "Treinamento de Atendimento",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Atendimento",
+    "level": 1,
+    "price": 80,
+    "description": "Treinamento rápido para melhorar comunicação, venda e pós-venda.",
+    "effects": {
+      "reputation": 8,
+      "clients": 4,
+      "productivity": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Atendimento"
+  },
+  {
+    "id": "global-campanha-local",
+    "name": "Campanha de Divulgação Local",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Marketing",
+    "level": 1,
+    "price": 100,
+    "description": "Divulgação em redes sociais e comunidade local para atrair novos clientes.",
+    "effects": {
+      "clients": 12,
+      "reputation": 4,
+      "operationalRisk": 1
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Divulgação"
+  },
+  {
+    "id": "global-catalogo-digital-basic",
+    "name": "Catálogo Digital Básico",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Tecnologia",
+    "level": 1,
+    "price": 95,
+    "description": "Catálogo online simples para apresentar produtos, serviços e preços.",
+    "effects": {
+      "clients": 8,
+      "organization": 5,
+      "innovation": 5
+    },
+    "unique": true,
+    "weeklyCost": 2,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Vendas"
+  },
+  {
+    "id": "global-embalagem-personalizada",
+    "name": "Embalagem Personalizada",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Embalagem",
+    "level": 1,
+    "price": 75,
+    "description": "Pacote de embalagens com identidade visual para melhorar apresentação do produto.",
+    "effects": {
+      "reputation": 7,
+      "clients": 3,
+      "stock": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "global-consultoria-ia-pro",
+    "name": "Consultoria de IA para Produtividade",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Tecnologia",
+    "level": 2,
+    "price": 170,
+    "description": "Uso de IA para descrições, posts, organização de tarefas, ideias e atendimento.",
+    "effects": {
+      "innovation": 16,
+      "productivity": 8,
+      "organization": 6
+    },
+    "unique": false,
+    "weeklyCost": 5,
+    "costType": "weekly",
+    "purchaseType": "recurring",
+    "function": "Produtividade"
+  },
+  {
+    "id": "global-expansao-espaco",
+    "name": "Expansão de Espaço",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Expansão",
+    "level": 3,
+    "price": 320,
+    "description": "Ampliação do espaço físico ou operacional para suportar mais clientes e estoque.",
+    "effects": {
+      "clients": 12,
+      "stock": 10,
+      "productivity": 8,
+      "operationalRisk": 3
+    },
+    "unique": true,
+    "weeklyCost": 12,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Crescimento"
+  },
+  {
+    "id": "global-vitrine-tematica",
+    "name": "Vitrine Temática",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Decoração",
+    "level": 2,
+    "price": 140,
+    "description": "Decoração de vitrine para datas, campanhas e lançamento de produtos.",
+    "effects": {
+      "clients": 10,
+      "reputation": 8,
+      "innovation": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Marketing"
+  },
+  {
+    "id": "global-manual-processos",
+    "name": "Manual de Processos Internos",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Estrutura",
+    "level": 2,
+    "price": 150,
+    "description": "Padroniza tarefas, atendimento, estoque e responsabilidades da empresa.",
+    "effects": {
+      "organization": 18,
+      "operationalRisk": -8,
+      "productivity": 5
+    },
+    "unique": true,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "permanent_upgrade",
+    "function": "Gestão"
+  },
+  {
+    "id": "global-estoque-organizado",
+    "name": "Sistema de Etiquetas de Estoque",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Logística",
+    "level": 1,
+    "price": 70,
+    "description": "Etiquetas e identificação para facilitar contagem, separação e controle.",
+    "effects": {
+      "stock": 5,
+      "organization": 10,
+      "operationalRisk": -3
+    },
+    "unique": true,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "permanent_upgrade",
+    "function": "Estoque"
+  },
+  {
+    "id": "global-maquininha-cartao",
+    "name": "Maquininha de Cartão",
+    "companyTypes": [
+      "all"
+    ],
+    "category": "Atendimento",
+    "level": 1,
+    "price": 85,
+    "description": "Facilita pagamentos e reduz perda de vendas por falta de opção.",
+    "effects": {
+      "clients": 6,
+      "productivity": 3
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Vendas"
+  },
+  {
+    "id": "vivi-flores-importadas",
+    "name": "Flores Importadas",
+    "companyTypes": [
+      "buques-da-vivi"
+    ],
+    "category": "Matéria-prima",
+    "level": 1,
+    "price": 85,
+    "description": "Flores diferenciadas para buquês premium e pedidos internacionais.",
+    "effects": {
+      "stock": 12,
+      "reputation": 6,
+      "clients": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "vivi-papel-coreano",
+    "name": "Papel Coreano para Buquês",
+    "companyTypes": [
+      "buques-da-vivi"
+    ],
+    "category": "Embalagem",
+    "level": 1,
+    "price": 55,
+    "description": "Papel decorativo elegante para acabamento de buquês.",
+    "effects": {
+      "stock": 8,
+      "reputation": 5
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "vivi-fitas-premium",
+    "name": "Fitas Premium",
+    "companyTypes": [
+      "buques-da-vivi"
+    ],
+    "category": "Embalagem",
+    "level": 1,
+    "price": 45,
+    "description": "Fitas acetinadas e decorativas para valorizar a entrega.",
+    "effects": {
+      "stock": 6,
+      "reputation": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "vivi-tesouras-florais",
+    "name": "Tesouras Florais Profissionais",
+    "companyTypes": [
+      "buques-da-vivi"
+    ],
+    "category": "Ferramentas",
+    "level": 1,
+    "price": 70,
+    "description": "Ferramentas adequadas para corte e montagem de arranjos.",
+    "effects": {
+      "productivity": 8,
+      "operationalRisk": -3
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Produção"
+  },
+  {
+    "id": "vivi-bancada-floral",
+    "name": "Bancada Floral",
+    "companyTypes": [
+      "buques-da-vivi"
+    ],
+    "category": "Mobiliário",
+    "level": 2,
+    "price": 160,
+    "description": "Espaço organizado para montagem de buquês e arranjos.",
+    "effects": {
+      "productivity": 12,
+      "organization": 8
+    },
+    "unique": true,
+    "weeklyCost": 3,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Produção"
+  },
+  {
+    "id": "vivi-camera-catalogo",
+    "name": "Câmera para Catálogo Internacional",
+    "companyTypes": [
+      "buques-da-vivi"
+    ],
+    "category": "Tecnologia",
+    "level": 2,
+    "price": 180,
+    "description": "Equipamento para criar fotos melhores dos buquês e fortalecer vendas online.",
+    "effects": {
+      "innovation": 10,
+      "reputation": 8,
+      "clients": 7
+    },
+    "unique": true,
+    "weeklyCost": 3,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Marketing"
+  },
+  {
+    "id": "vivi-sistema-encomendas",
+    "name": "Sistema de Encomendas Florais",
+    "companyTypes": [
+      "buques-da-vivi"
+    ],
+    "category": "Software",
+    "level": 2,
+    "price": 150,
+    "description": "Controle de pedidos, datas, endereços e personalização dos buquês.",
+    "effects": {
+      "organization": 16,
+      "productivity": 8,
+      "operationalRisk": -5
+    },
+    "unique": true,
+    "weeklyCost": 5,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Gestão"
+  },
+  {
+    "id": "vivi-embalagem-envio",
+    "name": "Embalagem Resistente para Envio",
+    "companyTypes": [
+      "buques-da-vivi"
+    ],
+    "category": "Logística",
+    "level": 2,
+    "price": 120,
+    "description": "Proteção para transporte de flores e envio com melhor apresentação.",
+    "effects": {
+      "operationalRisk": -8,
+      "reputation": 6,
+      "stock": 5
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Entrega"
+  },
+  {
+    "id": "vivi-vitrine-romantica",
+    "name": "Vitrine Romântica",
+    "companyTypes": [
+      "buques-da-vivi"
+    ],
+    "category": "Decoração",
+    "level": 2,
+    "price": 135,
+    "description": "Vitrine temática para atrair clientes em datas afetivas.",
+    "effects": {
+      "clients": 12,
+      "reputation": 8
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Marketing"
+  },
+  {
+    "id": "vivi-entrega-internacional",
+    "name": "Parceria com Entrega Internacional",
+    "companyTypes": [
+      "buques-da-vivi"
+    ],
+    "category": "Logística",
+    "level": 3,
+    "price": 260,
+    "description": "Serviço de logística para simular alcance internacional da marca.",
+    "effects": {
+      "clients": 20,
+      "innovation": 10,
+      "operationalRisk": 4
+    },
+    "unique": true,
+    "weeklyCost": 14,
+    "costType": "weekly",
+    "purchaseType": "recurring",
+    "function": "Expansão"
+  },
+  {
+    "id": "mel-formas-doces",
+    "name": "Formas para Doces",
+    "companyTypes": [
+      "doce-de-mel"
+    ],
+    "category": "Ferramentas",
+    "level": 1,
+    "price": 45,
+    "description": "Formas variadas para padronizar produção e apresentação.",
+    "effects": {
+      "productivity": 6,
+      "stock": 4
+    },
+    "unique": true,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "permanent_upgrade",
+    "function": "Produção"
+  },
+  {
+    "id": "mel-chocolate-nobre",
+    "name": "Chocolate Nobre",
+    "companyTypes": [
+      "doce-de-mel"
+    ],
+    "category": "Matéria-prima",
+    "level": 1,
+    "price": 90,
+    "description": "Chocolate de melhor qualidade para doces premium.",
+    "effects": {
+      "stock": 12,
+      "reputation": 8,
+      "clients": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "mel-leite-condensado",
+    "name": "Leite Condensado",
+    "companyTypes": [
+      "doce-de-mel"
+    ],
+    "category": "Matéria-prima",
+    "level": 1,
+    "price": 45,
+    "description": "Insumo base para brigadeiros, recheios e sobremesas.",
+    "effects": {
+      "stock": 10,
+      "productivity": 2
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "mel-embalagens-sobremesa",
+    "name": "Embalagens para Sobremesa",
+    "companyTypes": [
+      "doce-de-mel"
+    ],
+    "category": "Embalagem",
+    "level": 1,
+    "price": 65,
+    "description": "Potinhos, caixas e etiquetas para venda organizada.",
+    "effects": {
+      "stock": 8,
+      "reputation": 4,
+      "organization": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "mel-freezer-expositor",
+    "name": "Freezer Expositor",
+    "companyTypes": [
+      "doce-de-mel"
+    ],
+    "category": "Equipamentos",
+    "level": 2,
+    "price": 190,
+    "description": "Conservação e exposição de doces gelados.",
+    "effects": {
+      "stock": 10,
+      "reputation": 7,
+      "operationalRisk": -5
+    },
+    "unique": true,
+    "weeklyCost": 5,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Estrutura"
+  },
+  {
+    "id": "mel-vitrine-refrigerada",
+    "name": "Vitrine Refrigerada",
+    "companyTypes": [
+      "doce-de-mel"
+    ],
+    "category": "Equipamentos",
+    "level": 2,
+    "price": 210,
+    "description": "Expositor refrigerado para doces e sobremesas.",
+    "effects": {
+      "clients": 8,
+      "reputation": 10,
+      "stock": 8
+    },
+    "unique": true,
+    "weeklyCost": 6,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Experiência do cliente"
+  },
+  {
+    "id": "mel-batedeira-industrial",
+    "name": "Batedeira Industrial",
+    "companyTypes": [
+      "doce-de-mel"
+    ],
+    "category": "Equipamentos",
+    "level": 3,
+    "price": 280,
+    "description": "Aumenta produtividade e capacidade de produção.",
+    "effects": {
+      "productivity": 24,
+      "stock": 8,
+      "operationalRisk": -4
+    },
+    "unique": true,
+    "weeklyCost": 8,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Produção"
+  },
+  {
+    "id": "mel-confeiteira-auxiliar",
+    "name": "Confeiteira Auxiliar",
+    "companyTypes": [
+      "doce-de-mel"
+    ],
+    "category": "Equipe",
+    "level": 2,
+    "price": 155,
+    "description": "Ajuda na produção, acabamento e organização dos pedidos.",
+    "effects": {
+      "productivity": 16,
+      "reputation": 5,
+      "stock": 5
+    },
+    "unique": false,
+    "weeklyCost": 15,
+    "costType": "weekly",
+    "purchaseType": "recurring",
+    "function": "Equipe"
+  },
+  {
+    "id": "mel-campanha-doces-semana",
+    "name": "Campanha Doces da Semana",
+    "companyTypes": [
+      "doce-de-mel"
+    ],
+    "category": "Marketing",
+    "level": 2,
+    "price": 130,
+    "description": "Promoção semanal com doces em destaque.",
+    "effects": {
+      "clients": 16,
+      "reputation": 5,
+      "operationalRisk": 2
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Divulgação"
+  },
+  {
+    "id": "mel-cardapio-digital",
+    "name": "Cardápio Digital de Doces",
+    "companyTypes": [
+      "doce-de-mel"
+    ],
+    "category": "Tecnologia",
+    "level": 1,
+    "price": 95,
+    "description": "Lista online de doces, preços e opções de encomenda.",
+    "effects": {
+      "clients": 8,
+      "organization": 6,
+      "innovation": 5
+    },
+    "unique": true,
+    "weeklyCost": 2,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Vendas"
+  },
+  {
+    "id": "jdm-carro-exposicao",
+    "name": "Carro de Exposição JDM",
+    "companyTypes": [
+      "carros-jdm"
+    ],
+    "category": "Produtos",
+    "level": 1,
+    "price": 220,
+    "description": "Veículo de entrada para atrair atenção e iniciar o showroom.",
+    "effects": {
+      "stock": 10,
+      "reputation": 8,
+      "clients": 4
+    },
+    "unique": false,
+    "weeklyCost": 8,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Portfólio"
+  },
+  {
+    "id": "jdm-kit-aerodinamico",
+    "name": "Kit Aerodinâmico",
+    "companyTypes": [
+      "carros-jdm"
+    ],
+    "category": "Produtos",
+    "level": 1,
+    "price": 110,
+    "description": "Spoiler, saias e detalhes visuais para customização.",
+    "effects": {
+      "stock": 8,
+      "reputation": 6,
+      "innovation": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "jdm-rodas-esportivas",
+    "name": "Rodas Esportivas",
+    "companyTypes": [
+      "carros-jdm"
+    ],
+    "category": "Produtos",
+    "level": 1,
+    "price": 130,
+    "description": "Rodas para estética, performance e personalização.",
+    "effects": {
+      "stock": 10,
+      "reputation": 7,
+      "clients": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "jdm-som-automotivo",
+    "name": "Sistema de Som Automotivo",
+    "companyTypes": [
+      "carros-jdm"
+    ],
+    "category": "Produtos",
+    "level": 1,
+    "price": 120,
+    "description": "Kit de som para projetos personalizados.",
+    "effects": {
+      "stock": 8,
+      "clients": 4,
+      "reputation": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "jdm-suspensao-preparada",
+    "name": "Suspensão Preparada",
+    "companyTypes": [
+      "carros-jdm"
+    ],
+    "category": "Produtos",
+    "level": 2,
+    "price": 170,
+    "description": "Item de performance para carros de drift e tuning.",
+    "effects": {
+      "stock": 10,
+      "reputation": 8,
+      "clients": 5
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "jdm-catalogo-jdm",
+    "name": "Catálogo JDM",
+    "companyTypes": [
+      "carros-jdm"
+    ],
+    "category": "Tecnologia",
+    "level": 2,
+    "price": 135,
+    "description": "Catálogo com veículos, peças, estilo, performance e preços.",
+    "effects": {
+      "organization": 12,
+      "clients": 8,
+      "innovation": 8
+    },
+    "unique": true,
+    "weeklyCost": 3,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Vendas"
+  },
+  {
+    "id": "jdm-consultor-performance",
+    "name": "Consultor de Performance",
+    "companyTypes": [
+      "carros-jdm"
+    ],
+    "category": "Equipe",
+    "level": 2,
+    "price": 180,
+    "description": "Especialista para orientar clientes sobre montagem e performance.",
+    "effects": {
+      "productivity": 12,
+      "reputation": 10,
+      "clients": 6
+    },
+    "unique": false,
+    "weeklyCost": 18,
+    "costType": "weekly",
+    "purchaseType": "recurring",
+    "function": "Atendimento"
+  },
+  {
+    "id": "jdm-video-drift",
+    "name": "Vídeo Promocional Drift",
+    "companyTypes": [
+      "carros-jdm"
+    ],
+    "category": "Marketing",
+    "level": 2,
+    "price": 160,
+    "description": "Campanha visual para atrair fãs de drift e carros tunados.",
+    "effects": {
+      "clients": 18,
+      "reputation": 8,
+      "innovation": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Divulgação"
+  },
+  {
+    "id": "jdm-evento-encontro",
+    "name": "Evento de Encontro Automotivo",
+    "companyTypes": [
+      "carros-jdm"
+    ],
+    "category": "Experiência do Cliente",
+    "level": 3,
+    "price": 280,
+    "description": "Evento para comunidade JDM, exposição e networking.",
+    "effects": {
+      "clients": 24,
+      "reputation": 14,
+      "operationalRisk": 5
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Comunidade"
+  },
+  {
+    "id": "jdm-showroom-custom",
+    "name": "Espaço de Showroom Custom",
+    "companyTypes": [
+      "carros-jdm"
+    ],
+    "category": "Estrutura",
+    "level": 3,
+    "price": 360,
+    "description": "Ambiente temático para exposição de carros tunados e projetos.",
+    "effects": {
+      "reputation": 20,
+      "clients": 10,
+      "organization": 8,
+      "operationalRisk": 2
+    },
+    "unique": true,
+    "weeklyCost": 18,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Expansão"
+  },
+  {
+    "id": "baddie-colecao-capsula",
+    "name": "Coleção Cápsula",
+    "companyTypes": [
+      "baddie-beauty"
+    ],
+    "category": "Produtos",
+    "level": 1,
+    "price": 120,
+    "description": "Pequena coleção com peças de alto impacto visual.",
+    "effects": {
+      "stock": 12,
+      "reputation": 8,
+      "clients": 5
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "baddie-manequins",
+    "name": "Manequins",
+    "companyTypes": [
+      "baddie-beauty"
+    ],
+    "category": "Mobiliário",
+    "level": 1,
+    "price": 75,
+    "description": "Exposição de looks para melhorar percepção de estilo.",
+    "effects": {
+      "reputation": 5,
+      "clients": 3
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Vitrine"
+  },
+  {
+    "id": "baddie-arara-premium",
+    "name": "Arara Premium",
+    "companyTypes": [
+      "baddie-beauty"
+    ],
+    "category": "Mobiliário",
+    "level": 1,
+    "price": 85,
+    "description": "Organização e exposição elegante das peças.",
+    "effects": {
+      "organization": 6,
+      "reputation": 4,
+      "stock": 3
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Loja"
+  },
+  {
+    "id": "baddie-espelho-provador",
+    "name": "Espelho de Provador",
+    "companyTypes": [
+      "baddie-beauty"
+    ],
+    "category": "Experiência do Cliente",
+    "level": 1,
+    "price": 95,
+    "description": "Melhora a experiência de prova e decisão de compra.",
+    "effects": {
+      "clients": 5,
+      "reputation": 5
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Atendimento"
+  },
+  {
+    "id": "baddie-provador-instagramavel",
+    "name": "Provador Instagramável",
+    "companyTypes": [
+      "baddie-beauty"
+    ],
+    "category": "Decoração",
+    "level": 2,
+    "price": 180,
+    "description": "Espaço visual para fotos e divulgação espontânea.",
+    "effects": {
+      "clients": 12,
+      "reputation": 10,
+      "innovation": 5
+    },
+    "unique": true,
+    "weeklyCost": 4,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Experiência do cliente"
+  },
+  {
+    "id": "baddie-kit-fotos-fashion",
+    "name": "Kit de Fotos Fashion",
+    "companyTypes": [
+      "baddie-beauty"
+    ],
+    "category": "Marketing",
+    "level": 2,
+    "price": 145,
+    "description": "Luz, fundo e produção para fotos de peças e campanhas.",
+    "effects": {
+      "innovation": 10,
+      "reputation": 8,
+      "clients": 7
+    },
+    "unique": true,
+    "weeklyCost": 3,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Divulgação"
+  },
+  {
+    "id": "baddie-catalogo-online",
+    "name": "Catálogo Online",
+    "companyTypes": [
+      "baddie-beauty"
+    ],
+    "category": "Tecnologia",
+    "level": 1,
+    "price": 100,
+    "description": "Catálogo digital para mostrar looks, tamanhos e combinações.",
+    "effects": {
+      "clients": 8,
+      "organization": 8,
+      "innovation": 5
+    },
+    "unique": true,
+    "weeklyCost": 2,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Vendas"
+  },
+  {
+    "id": "baddie-social-media-fashion",
+    "name": "Social Media Fashion",
+    "companyTypes": [
+      "baddie-beauty"
+    ],
+    "category": "Equipe",
+    "level": 2,
+    "price": 165,
+    "description": "Profissional para posts, tendências, vídeos curtos e campanhas.",
+    "effects": {
+      "clients": 16,
+      "reputation": 8,
+      "innovation": 8
+    },
+    "unique": false,
+    "weeklyCost": 15,
+    "costType": "weekly",
+    "purchaseType": "recurring",
+    "function": "Marketing"
+  },
+  {
+    "id": "baddie-embalagem-premium",
+    "name": "Embalagem Premium",
+    "companyTypes": [
+      "baddie-beauty"
+    ],
+    "category": "Embalagem",
+    "level": 1,
+    "price": 80,
+    "description": "Sacolas, etiquetas e embalagem com aparência fashion.",
+    "effects": {
+      "reputation": 8,
+      "clients": 3,
+      "stock": 4
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Produto"
+  },
+  {
+    "id": "baddie-drop-semana",
+    "name": "Campanha Drop da Semana",
+    "companyTypes": [
+      "baddie-beauty"
+    ],
+    "category": "Marketing",
+    "level": 2,
+    "price": 140,
+    "description": "Lançamento semanal de peças com senso de urgência e estilo.",
+    "effects": {
+      "clients": 18,
+      "reputation": 6,
+      "operationalRisk": 2
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Divulgação"
+  },
+  {
+    "id": "fixlab-kit-limpeza-eletronica",
+    "name": "Kit de Limpeza Eletrônica",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Ferramentas",
+    "level": 1,
+    "price": 55,
+    "description": "Pincéis, álcool isopropílico e ferramentas de limpeza técnica.",
+    "effects": {
+      "productivity": 5,
+      "operationalRisk": -4,
+      "stock": 3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Manutenção"
+  },
+  {
+    "id": "fixlab-gaveteiro-pecas",
+    "name": "Gaveteiro de Peças",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "category": "Mobiliário",
+    "level": 1,
+    "price": 75,
+    "description": "Organização de conectores, parafusos, placas e componentes.",
+    "effects": {
+      "organization": 10,
+      "productivity": 4,
+      "operationalRisk": -3
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Estoque"
+  },
+  {
+    "id": "luxdrive-polimento-premium",
+    "name": "Serviço de Polimento Premium",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Experiência do Cliente",
+    "level": 2,
+    "price": 150,
+    "description": "Prepara veículos para exposição e entrega com aparência superior.",
+    "effects": {
+      "reputation": 10,
+      "clients": 5
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Showroom"
+  },
+  {
+    "id": "luxdrive-sala-negociacao",
+    "name": "Sala de Negociação Luxo",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "category": "Estrutura",
+    "level": 3,
+    "price": 290,
+    "description": "Espaço reservado para atendimento premium e fechamento de vendas.",
+    "effects": {
+      "reputation": 18,
+      "clients": 8,
+      "organization": 6
+    },
+    "unique": true,
+    "weeklyCost": 14,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Vendas"
+  },
+  {
+    "id": "atelie-prateleiras-decoradas",
+    "name": "Prateleiras Decoradas",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "category": "Mobiliário",
+    "level": 1,
+    "price": 85,
+    "description": "Organiza caixas, presentes e composições de forma visualmente atrativa.",
+    "effects": {
+      "organization": 7,
+      "reputation": 5,
+      "stock": 4
+    },
+    "unique": true,
+    "weeklyCost": 1,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Loja"
+  },
+  {
+    "id": "imperio-gamer-area-teste",
+    "name": "Área de Teste Gamer",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "category": "Experiência do Cliente",
+    "level": 3,
+    "price": 260,
+    "description": "Espaço para clientes testarem computadores, periféricos e consoles.",
+    "effects": {
+      "clients": 15,
+      "reputation": 14,
+      "innovation": 8
+    },
+    "unique": true,
+    "weeklyCost": 12,
+    "costType": "weekly",
+    "purchaseType": "permanent_upgrade",
+    "function": "Experiência do cliente"
+  },
+  {
+    "id": "dougnuts-kit-delivery",
+    "name": "Kit Delivery Seguro",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "category": "Logística",
+    "level": 1,
+    "price": 85,
+    "description": "Embalagens e processo de entrega para manter qualidade do produto.",
+    "effects": {
+      "clients": 6,
+      "reputation": 5,
+      "operationalRisk": -3
+    },
+    "unique": false,
+    "weeklyCost": 0,
+    "costType": "none",
+    "purchaseType": "consumable",
+    "function": "Entrega"
+  }
+]

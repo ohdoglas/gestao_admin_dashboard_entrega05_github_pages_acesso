@@ -1,0 +1,168 @@
+[
+  {
+    "id": "round-01",
+    "title": "Aula 01 — Ideia inicial da empresa",
+    "date": "Aula 01",
+    "description": "Criação da ideia da empresa fictícia: nome, segmento, público e tecnologias possíveis.",
+    "companyResults": [
+      {
+        "companyId": "dougnuts",
+        "summary": "Empresa modelo criada pelo professor para demonstrar IA, branding, site e gestão.",
+        "effects": {
+          "xp": 20,
+          "innovation": 10
+        }
+      },
+      {
+        "companyId": "fixlab",
+        "summary": "Pedro definiu uma empresa de manutenção de eletrônicos para o público geral.",
+        "effects": {
+          "xp": 20,
+          "organization": 5
+        }
+      },
+      {
+        "companyId": "luxdrive",
+        "summary": "Julio definiu uma empresa voltada à venda de carros de luxo.",
+        "effects": {
+          "xp": 20,
+          "reputation": 5
+        }
+      },
+      {
+        "companyId": "atelie-presente",
+        "summary": "Irene iniciou a proposta de um ateliê de presentes personalizados.",
+        "effects": {
+          "xp": 20,
+          "reputation": 5
+        }
+      },
+      {
+        "companyId": "imperio-gamer",
+        "summary": "Eloah definiu uma empresa de venda e montagem de PCs gamer.",
+        "effects": {
+          "xp": 20,
+          "innovation": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "round-02",
+    "title": "Aula 02 — Primeiros passos visuais do branding",
+    "date": "Aula 02",
+    "description": "Definição inicial de paleta, estilo, fontes, slogan, logo ou símbolo com apoio de IA.",
+    "companyResults": [
+      {
+        "companyId": "dougnuts",
+        "summary": "Professor demonstrou criação de marca, prompts, propaganda, embalagem e site da Dougnuts.",
+        "effects": {
+          "xp": 30,
+          "innovation": 15,
+          "reputation": 10
+        }
+      },
+      {
+        "companyId": "fixlab",
+        "summary": "FixLab definiu estilo animado, paleta azul e frase de posicionamento.",
+        "effects": {
+          "xp": 30,
+          "reputation": 5,
+          "organization": 5
+        }
+      },
+      {
+        "companyId": "luxdrive",
+        "summary": "LuxDrive definiu preto, dourado e cinza escuro, estilo esportivo e slogan de luxo.",
+        "effects": {
+          "xp": 30,
+          "reputation": 8
+        }
+      },
+      {
+        "companyId": "atelie-presente",
+        "summary": "Ateliê do Presente pesquisou paletas delicadas e direção visual romântica/artesanal.",
+        "effects": {
+          "xp": 20,
+          "organization": 5
+        }
+      },
+      {
+        "companyId": "imperio-gamer",
+        "summary": "Império Gamer pesquisou paleta neon, fontes futuristas e frases para marca gamer.",
+        "effects": {
+          "xp": 20,
+          "innovation": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "round-04-foundation-new-companies",
+    "title": "Aula 04 — Nivelamento das novas empresas",
+    "date": "Aula 04",
+    "description": "Entrada de novos alunos e criação inicial de quatro novas empresas. Status: fase de fundação.",
+    "companyResults": [
+      {
+        "companyId": "buques-da-vivi",
+        "summary": "Buquês da Vivi entrou no jogo em fase de fundação, com foco em buquês e flores para mercado internacional.",
+        "effects": {
+          "xp": 10,
+          "organization": 5
+        }
+      },
+      {
+        "companyId": "doce-de-mel",
+        "summary": "Doce de Mel entrou no jogo em fase de fundação, com foco em doces e sobremesas variadas.",
+        "effects": {
+          "xp": 10,
+          "organization": 5
+        }
+      },
+      {
+        "companyId": "carros-jdm",
+        "summary": "Carros JDM entrou no jogo em fase de fundação, com foco em carros tunados, drift e cultura automotiva japonesa.",
+        "effects": {
+          "xp": 10,
+          "innovation": 5
+        }
+      },
+      {
+        "companyId": "baddie-beauty",
+        "summary": "Baddie Beauty entrou no jogo em fase de fundação, com foco em moda feminina, atitude e autenticidade.",
+        "effects": {
+          "xp": 10,
+          "reputation": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "round-05-migracao-compras-antigas",
+    "title": "Entrega 05 — Conferência das compras antigas",
+    "date": "Entrega 05",
+    "description": "Conferência do JSON antigo para preservar métricas das empresas antigas e registrar aviso sobre inventário/transações.",
+    "companyResults": [
+      {
+        "companyId": "fixlab",
+        "summary": "FixLab teve métricas conferidas com o JSON antigo. Itens recuperados no inventário: 0.",
+        "effects": {}
+      },
+      {
+        "companyId": "luxdrive",
+        "summary": "LuxDrive teve métricas conferidas com o JSON antigo. Itens recuperados no inventário: 0.",
+        "effects": {}
+      },
+      {
+        "companyId": "atelie-presente",
+        "summary": "Ateliê do Presente teve métricas conferidas com o JSON antigo. Itens recuperados no inventário: 0.",
+        "effects": {}
+      },
+      {
+        "companyId": "imperio-gamer",
+        "summary": "Império Gamer teve métricas conferidas com o JSON antigo. Itens recuperados no inventário: 0.",
+        "effects": {}
+      }
+    ]
+  }
+]

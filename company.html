@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detalhes da Empresa</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <header class="app-header detail-app-header">
+    <div class="brand-block">
+      <span class="eyebrow">Detalhes da empresa</span>
+      <h1 id="pageTitle">Carregando...</h1>
+      <p id="pageSubtitle">Inventário, histórico de rodadas e observações do professor.</p>
+    </div>
+    <nav class="main-nav">
+      <a class="nav-link" href="index.html">Resumo</a>
+      <a class="nav-link" href="admin.html">Painel do Professor</a>
+      <a class="nav-link" href="shop.html">Loja</a>
+      <a class="nav-link" href="events.html">Eventos</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn secondary" href="index.html">Voltar ao resumo</a>
+      <button class="btn" id="btnExportCompany">Exportar empresa</button>
+    </div>
+  </header>
+
+  <main class="layout detail-layout">
+    <section id="companyHero" class="company-hero"></section>
+
+    <section class="detail-section">
+      <div class="section-title">
+        <h2>Valoração empresarial</h2>
+        <p>Indicadores financeiros simulados: valor estimado, patrimônio, lucro, gastos e potencial de crescimento.</p>
+      </div>
+      <div id="valuationGrid" class="detail-grid"></div>
+    </section>
+
+    <section class="detail-section">
+      <div class="section-title">
+        <h2>Indicadores completos</h2>
+        <p>Métricas operacionais usadas para acompanhar a evolução da empresa no jogo.</p>
+      </div>
+      <div id="detailMetrics" class="detail-grid"></div>
+    </section>
+
+    <section class="detail-section two-columns">
+      <article class="panel">
+        <div class="section-title compact">
+          <h2>Inventário</h2>
+          <p>Itens comprados aparecerão aqui nas próximas rodadas.</p>
+        </div>
+        <div id="inventoryList"></div>
+      </article>
+
+      <article class="panel">
+        <div class="section-title compact">
+          <h2>Custos semanais</h2>
+          <p>Despesas recorrentes geradas por itens comprados.</p>
+        </div>
+        <div id="weeklyCostList"></div>
+      </article>
+    </section>
+
+    <section class="detail-section">
+      <article class="panel">
+        <div class="section-title compact">
+          <h2>Observações do professor</h2>
+          <p>Anotações estratégicas para acompanhamento da empresa.</p>
+        </div>
+        <div id="teacherNotes" class="notes-box"></div>
+      </article>
+    </section>
+
+    <section class="detail-section">
+      <div class="section-title">
+        <h2>Histórico de rodadas</h2>
+        <p>Registro das aulas, entregas e impactos da empresa ao longo do jogo.</p>
+      </div>
+      <div id="roundTimeline" class="timeline"></div>
+    </section>
+
+    <section class="detail-section">
+      <div class="section-title">
+        <h2>Ajustes manuais do professor</h2>
+        <p>Bônus, penalidades e edições registradas pelo painel de controle.</p>
+      </div>
+      <div id="transactionTimeline" class="timeline"></div>
+    </section>
+  </main>
+
+  <script src="src/shared.js"></script>
+  <script src="src/company.js"></script>
+</body>
+</html>

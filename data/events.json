@@ -1,0 +1,242 @@
+[
+  {
+    "id": "stock-shortage",
+    "title": "Ruptura de estoque",
+    "category": "Operação",
+    "scope": "company",
+    "companyTypes": [
+      "all"
+    ],
+    "description": "Um item importante acabou antes do previsto. A empresa precisa reorganizar compras, prioridades e atendimento.",
+    "challenge": "Crie uma resposta administrativa: quais itens serão repostos primeiro e como a empresa avisará os clientes?",
+    "suggestedEffects": {
+      "stock": -10,
+      "operationalRisk": 8,
+      "organization": -3
+    }
+  },
+  {
+    "id": "viral-post",
+    "title": "Post viralizou",
+    "category": "Marketing",
+    "scope": "company",
+    "companyTypes": [
+      "all"
+    ],
+    "description": "Uma publicação chamou atenção do público e gerou procura acima do normal.",
+    "challenge": "Explique como a empresa irá atender ao aumento de demanda sem perder qualidade.",
+    "suggestedEffects": {
+      "clients": 15,
+      "reputation": 8,
+      "operationalRisk": 3
+    }
+  },
+  {
+    "id": "supplier-delay",
+    "title": "Fornecedor atrasou",
+    "category": "Fornecedores",
+    "scope": "company",
+    "companyTypes": [
+      "all"
+    ],
+    "description": "O fornecedor atrasou uma entrega essencial, exigindo planejamento e comunicação.",
+    "challenge": "Monte um plano de contingência para não paralisar a operação.",
+    "suggestedEffects": {
+      "productivity": -6,
+      "operationalRisk": 10,
+      "reputation": -4
+    }
+  },
+  {
+    "id": "organized-management",
+    "title": "Gestão organizada",
+    "category": "Administração",
+    "scope": "company",
+    "companyTypes": [
+      "all"
+    ],
+    "description": "A empresa entregou controles claros, planilha organizada e boas justificativas de compra.",
+    "challenge": "Registre quais controles ajudaram a empresa a crescer.",
+    "suggestedEffects": {
+      "organization": 12,
+      "reputation": 5,
+      "xp": 30
+    }
+  },
+  {
+    "id": "customer-complaint",
+    "title": "Reclamação de cliente",
+    "category": "Atendimento",
+    "scope": "company",
+    "companyTypes": [
+      "all"
+    ],
+    "description": "Um cliente ficou insatisfeito e a empresa precisa responder de forma profissional.",
+    "challenge": "Crie uma resposta ao cliente e uma ação para evitar que o problema se repita.",
+    "suggestedEffects": {
+      "reputation": -8,
+      "operationalRisk": 6
+    }
+  },
+  {
+    "id": "tech-upgrade",
+    "title": "Atualização tecnológica",
+    "category": "Tecnologia",
+    "scope": "company",
+    "companyTypes": [
+      "all"
+    ],
+    "description": "A empresa adotou uma ferramenta que melhora controle, atendimento ou produtividade.",
+    "challenge": "Explique qual processo será melhorado pela tecnologia.",
+    "suggestedEffects": {
+      "innovation": 10,
+      "productivity": 8,
+      "organization": 5
+    }
+  },
+  {
+    "id": "cash-pressure",
+    "title": "Pressão no caixa",
+    "category": "Financeiro",
+    "scope": "company",
+    "companyTypes": [
+      "all"
+    ],
+    "description": "As despesas cresceram e a empresa precisa revisar prioridades.",
+    "challenge": "Analise o que pode ser reduzido, adiado ou renegociado.",
+    "suggestedEffects": {
+      "cash": -80,
+      "organization": 5,
+      "operationalRisk": 8
+    }
+  },
+  {
+    "id": "quality-praise",
+    "title": "Cliente elogiou a qualidade",
+    "category": "Reputação",
+    "scope": "company",
+    "companyTypes": [
+      "all"
+    ],
+    "description": "Um cliente publicou um elogio sobre a qualidade do produto ou atendimento.",
+    "challenge": "Transforme o elogio em uma oportunidade de marketing.",
+    "suggestedEffects": {
+      "reputation": 12,
+      "clients": 6,
+      "xp": 20
+    }
+  },
+  {
+    "id": "employee-overload",
+    "title": "Equipe sobrecarregada",
+    "category": "Equipe",
+    "scope": "company",
+    "companyTypes": [
+      "all"
+    ],
+    "description": "A operação cresceu, mas a equipe está no limite.",
+    "challenge": "Decida se a empresa deve contratar, automatizar ou reduzir escopo temporariamente.",
+    "suggestedEffects": {
+      "productivity": -8,
+      "operationalRisk": 10,
+      "organization": 4
+    }
+  },
+  {
+    "id": "local-competition",
+    "title": "Concorrente apareceu",
+    "category": "Mercado",
+    "scope": "company",
+    "companyTypes": [
+      "all"
+    ],
+    "description": "Um novo concorrente começou a disputar o mesmo público.",
+    "challenge": "Defina um diferencial competitivo para proteger a reputação e os clientes.",
+    "suggestedEffects": {
+      "clients": -6,
+      "reputation": -3,
+      "innovation": 5
+    }
+  },
+  {
+    "id": "fixlab-warranty-return",
+    "title": "Retorno de garantia",
+    "category": "Atendimento",
+    "scope": "company",
+    "companyTypes": [
+      "fixlab"
+    ],
+    "description": "Um aparelho voltou com o mesmo defeito após o reparo.",
+    "challenge": "Crie um controle de garantia e checklist de diagnóstico.",
+    "suggestedEffects": {
+      "reputation": -8,
+      "operationalRisk": 8,
+      "organization": 6
+    }
+  },
+  {
+    "id": "luxdrive-premium-client",
+    "title": "Cliente premium indeciso",
+    "category": "Vendas",
+    "scope": "company",
+    "companyTypes": [
+      "luxdrive"
+    ],
+    "description": "Um cliente quer comparar esportividade, conforto e tecnologia antes de comprar.",
+    "challenge": "Monte uma tabela comparativa para apoiar a decisão.",
+    "suggestedEffects": {
+      "clients": 6,
+      "organization": 8,
+      "reputation": 6
+    }
+  },
+  {
+    "id": "atelie-special-date",
+    "title": "Data comemorativa chegando",
+    "category": "Demanda",
+    "scope": "company",
+    "companyTypes": [
+      "atelie-presente"
+    ],
+    "description": "A procura por presentes personalizados aumentou por causa de uma data especial.",
+    "challenge": "Organize estoque, prazos e catálogo de opções.",
+    "suggestedEffects": {
+      "clients": 14,
+      "stock": -5,
+      "operationalRisk": 5
+    }
+  },
+  {
+    "id": "gamer-budget-client",
+    "title": "Cliente com orçamento limitado",
+    "category": "Vendas",
+    "scope": "company",
+    "companyTypes": [
+      "imperio-gamer"
+    ],
+    "description": "Um cliente quer um PC gamer, mas tem orçamento curto.",
+    "challenge": "Crie três opções de build: básica, intermediária e avançada.",
+    "suggestedEffects": {
+      "clients": 8,
+      "organization": 8,
+      "reputation": 4
+    }
+  },
+  {
+    "id": "dougnuts-pistachio-boom",
+    "title": "Boom do donut de pistache",
+    "category": "Demanda",
+    "scope": "company",
+    "companyTypes": [
+      "dougnuts"
+    ],
+    "description": "O donut de pistache viralizou e a demanda ficou acima do estoque.",
+    "challenge": "Reorganize produção, compras e divulgação para aproveitar a oportunidade.",
+    "suggestedEffects": {
+      "clients": 15,
+      "stock": -8,
+      "reputation": 8,
+      "operationalRisk": 4
+    }
+  }
+]

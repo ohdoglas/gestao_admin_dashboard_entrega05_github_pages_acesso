@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard de Gestão Administrativa</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand-block">
+      <span class="eyebrow">Gestão Administrativa Gamificada</span>
+      <h1>Dashboard das Empresas</h1>
+      <p>Controle visual das empresas fictícias, métricas do jogo e evolução administrativa.</p>
+      <p class="access-hint">Modo aluno: use <code>?company=id-da-empresa</code>. Modo professor libera controle completo.</p>
+    </div>
+    <nav class="main-nav">
+      <a class="nav-link active" href="index.html">Resumo</a>
+      <a class="nav-link" href="admin.html">Painel do Professor</a>
+      <a class="nav-link" href="shop.html">Loja</a>
+      <a class="nav-link" href="events.html">Eventos</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn secondary" id="btnReload">Recarregar JSON</button>
+      <button class="btn" id="btnExport">Exportar resumo</button>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="summary-panel">
+      <article class="summary-card"><span>Empresas</span><strong id="totalCompanies">0</strong></article>
+      <article class="summary-card"><span>Maior valor de mercado</span><strong id="topMarketValue">0</strong></article>
+      <article class="summary-card"><span>Maior reputação</span><strong id="topReputation">0</strong></article>
+      <article class="summary-card danger"><span>Maior risco operacional</span><strong id="topRisk">0</strong></article>
+    </section>
+    <section class="toolbar">
+      <div>
+        <h2>Resumo geral</h2>
+        <p>Use esta tela no projetor para mostrar a evolução das empresas.</p>
+      </div>
+      <label class="search-box">
+        <span>Buscar empresa</span>
+        <input type="search" id="searchInput" placeholder="Ex.: FixLab, LuxDrive, Gamer..." />
+      </label>
+    </section>
+    <section id="companyGrid" class="company-grid" aria-live="polite"></section>
+  </main>
+  <script src="src/shared.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

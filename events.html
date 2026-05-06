@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eventos e Rodadas</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <header class="app-header detail-app-header">
+    <div class="brand-block">
+      <span class="eyebrow">Gestão Administrativa Gamificada</span>
+      <h1>Eventos e Rodadas</h1>
+      <p>Sorteie adversidades, aplique impactos e faça o fechamento semanal de despesas.</p>
+    </div>
+    <nav class="main-nav">
+      <a class="nav-link" href="index.html">Resumo</a>
+      <a class="nav-link" href="admin.html">Painel do Professor</a>
+      <a class="nav-link" href="shop.html">Loja</a>
+      <a class="nav-link active" href="events.html">Eventos</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn secondary" id="btnReloadEvents">Recarregar</button>
+      <button class="btn" id="btnExportState">Exportar estado</button>
+    </div>
+  </header>
+
+  <main class="layout events-layout">
+    <section class="panel">
+      <div class="section-title compact">
+        <h2>Empresa da rodada</h2>
+        <p>Selecione a empresa para sortear evento e aplicar impactos.</p>
+      </div>
+
+      <div class="filters-grid">
+        <label>
+          <span>Empresa</span>
+          <select id="companySelect"></select>
+        </label>
+
+        <label>
+          <span>Categoria</span>
+          <select id="eventCategoryFilter">
+            <option value="all">Todas</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Busca</span>
+          <input id="eventSearch" type="search" placeholder="Ex.: estoque, cliente, fornecedor..." />
+        </label>
+      </div>
+    </section>
+
+    <section id="eventCompanyPreview" class="company-hero"></section>
+
+    <section class="events-grid">
+      <article class="panel event-panel">
+        <div class="section-title compact">
+          <h2>Sorteio de adversidade</h2>
+          <p>O evento sorteado traz impacto sugerido, mas você pode editar antes de aplicar.</p>
+        </div>
+
+        <button class="btn full" id="btnDrawEvent">Sortear evento compatível</button>
+
+        <div id="drawnEvent" class="drawn-event empty-state">
+          <strong>Nenhum evento sorteado ainda.</strong>
+          <p>Clique em sortear para gerar uma adversidade da rodada.</p>
+        </div>
+
+        <form id="eventEffectsForm" class="admin-form metric-form hidden"></form>
+      </article>
+
+      <article class="panel event-panel">
+        <div class="section-title compact">
+          <h2>Fechamento semanal</h2>
+          <p>Aplique as despesas recorrentes dos itens comprados pela empresa.</p>
+        </div>
+
+        <div id="weeklyCostPanel"></div>
+
+        <div class="weekly-actions">
+          <button class="btn" id="btnApplyWeeklyCost">Aplicar custos da empresa</button>
+          <button class="btn secondary" id="btnApplyAllWeeklyCosts">Aplicar custos de todas</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="detail-section">
+      <div class="section-title">
+        <h2>Eventos disponíveis</h2>
+        <p>Lista filtrada de eventos compatíveis com a empresa selecionada.</p>
+      </div>
+      <div id="eventsList" class="items-grid"></div>
+    </section>
+
+    <section class="detail-section">
+      <div class="section-title">
+        <h2>Histórico recente de eventos e custos</h2>
+        <p>Registros aplicados nesta etapa do jogo.</p>
+      </div>
+      <div id="eventsTimeline" class="timeline"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="src/shared.js"></script>
+  <script src="src/events.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "migration-imperio-gamer-legacy-check",
+    "companyId": "imperio-gamer",
+    "title": "Conferência com JSON antigo",
+    "description": "Métricas operacionais conferidas com JSON antigo. Itens de inventário recuperados: 0. Observação: se o JSON antigo for apenas resumo, compras exatas não ficam disponíveis.",
+    "effects": {},
+    "type": "migration",
+    "createdAt": "2026-05-06T11:15:07.996990",
+    "migratedFrom": "JSON_ANTIGO"
+  },
+  {
+    "id": "migration-atelie-presente-legacy-check",
+    "companyId": "atelie-presente",
+    "title": "Conferência com JSON antigo",
+    "description": "Métricas operacionais conferidas com JSON antigo. Itens de inventário recuperados: 0. Observação: se o JSON antigo for apenas resumo, compras exatas não ficam disponíveis.",
+    "effects": {},
+    "type": "migration",
+    "createdAt": "2026-05-06T11:15:07.996990",
+    "migratedFrom": "JSON_ANTIGO"
+  },
+  {
+    "id": "migration-luxdrive-legacy-check",
+    "companyId": "luxdrive",
+    "title": "Conferência com JSON antigo",
+    "description": "Métricas operacionais conferidas com JSON antigo. Itens de inventário recuperados: 0. Observação: se o JSON antigo for apenas resumo, compras exatas não ficam disponíveis.",
+    "effects": {},
+    "type": "migration",
+    "createdAt": "2026-05-06T11:15:07.996990",
+    "migratedFrom": "JSON_ANTIGO"
+  },
+  {
+    "id": "migration-fixlab-legacy-check",
+    "companyId": "fixlab",
+    "title": "Conferência com JSON antigo",
+    "description": "Métricas operacionais conferidas com JSON antigo. Itens de inventário recuperados: 0. Observação: se o JSON antigo for apenas resumo, compras exatas não ficam disponíveis.",
+    "effects": {},
+    "type": "migration",
+    "createdAt": "2026-05-06T11:15:07.996990",
+    "migratedFrom": "JSON_ANTIGO"
+  }
+]

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel do Professor</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <header class="app-header detail-app-header">
+    <div class="brand-block">
+      <span class="eyebrow">Controle do professor</span>
+      <h1>Painel do Professor</h1>
+      <p>Edite métricas, aplique bônus ou penalidades, registre observações e exporte o estado salvo.</p>
+    </div>
+    <nav class="main-nav">
+      <a class="nav-link" href="index.html">Resumo</a>
+      <a class="nav-link active" href="admin.html">Painel do Professor</a>
+      <a class="nav-link" href="shop.html">Loja</a>
+      <a class="nav-link" href="events.html">Eventos</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn secondary" id="btnImport">Importar JSON</button>
+      <button class="btn" id="btnExportState">Exportar estado</button>
+      <input type="file" id="importFile" accept="application/json" hidden />
+    </div>
+  </header>
+
+  <main class="layout admin-layout">
+    <section class="admin-sidebar panel">
+      <div class="section-title compact">
+        <h2>Empresas</h2>
+        <p>Selecione a empresa que será ajustada.</p>
+      </div>
+      <div id="adminCompanyList" class="admin-company-list"></div>
+
+      <div class="danger-zone">
+        <h3>Backup e restauração</h3>
+        <p>Exporte o estado antes de resetar.</p>
+        <button class="btn secondary full" id="btnResetBase">Resetar para JSON base</button>
+      </div>
+    </section>
+
+    <section class="admin-main">
+      <section id="adminCompanyPreview" class="company-hero"></section>
+
+      <section class="panel">
+        <div class="section-title compact">
+          <h2>Edição rápida de identidade</h2>
+          <p>Use esta área para atualizar logo, slogan e informações visuais básicas.</p>
+        </div>
+
+        <form id="identityForm" class="admin-form">
+          <label>
+            <span>Nome</span>
+            <input name="name" type="text" />
+          </label>
+
+          <label>
+            <span>Dono(a)</span>
+            <input name="owner" type="text" />
+          </label>
+
+          <label>
+            <span>Segmento</span>
+            <input name="segment" type="text" />
+          </label>
+
+          <label>
+            <span>Fundado</span>
+            <input name="founded" type="text" />
+          </label>
+
+          <label>
+            <span>Escala empresarial</span>
+            <select name="businessScale">
+              <option value="artesanal">Artesanal</option>
+              <option value="micro_internacional">Micro internacional</option>
+              <option value="pequeno_varejo">Pequeno varejo</option>
+              <option value="varejo_moda">Varejo de moda</option>
+              <option value="servico_tecnico">Serviço técnico</option>
+              <option value="nicho_tecnologico">Nicho tecnológico</option>
+              <option value="automotivo_performance">Automotivo performance</option>
+              <option value="automotivo_premium">Automotivo premium</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Fase da empresa</span>
+            <select name="businessStage">
+              <option value="Fundação">Fundação</option>
+              <option value="Operação">Operação</option>
+            </select>
+          </label>
+
+          <label class="span-2">
+            <span>Slogan</span>
+            <input name="slogan" type="text" />
+          </label>
+
+          <label class="span-2">
+            <span>Caminho da logo</span>
+            <input name="logo" type="text" placeholder="assets/logos/minha-logo.png" />
+          </label>
+
+          <label class="span-2">
+            <span>Observações do professor</span>
+            <textarea name="notes" rows="4"></textarea>
+          </label>
+
+          <button class="btn span-2" type="submit">Salvar identidade e observações</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="section-title compact">
+          <h2>Valoração e finanças</h2>
+          <p>Campos usados para calcular valor estimado, patrimônio, gastos e lucro.</p>
+        </div>
+
+        <form id="financialForm" class="admin-form metric-form">
+          <label>
+            <span>Capital inicial</span>
+            <input name="startingCapital" type="number" step="1" />
+          </label>
+          <label>
+            <span>Ativos base</span>
+            <input name="baseAssets" type="number" step="1" />
+          </label>
+          <label>
+            <span>Gastos acumulados</span>
+            <input name="totalExpenses" type="number" step="1" />
+          </label>
+          <label>
+            <span>Lucro acumulado</span>
+            <input name="accumulatedProfit" type="number" step="1" />
+          </label>
+          <label class="span-2">
+            <span>Lucro da última rodada</span>
+            <input name="lastRoundProfit" type="number" step="1" />
+          </label>
+          <button class="btn span-2" type="submit">Salvar finanças</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="section-title compact">
+          <h2>Métricas da empresa</h2>
+          <p>Edite diretamente os valores atuais da empresa selecionada.</p>
+        </div>
+
+        <form id="metricsForm" class="admin-form metric-form"></form>
+      </section>
+
+      <section class="panel">
+        <div class="section-title compact">
+          <h2>Ajuste rápido de rodada</h2>
+          <p>Aplique bônus ou penalidade em uma métrica e registre no histórico.</p>
+        </div>
+
+        <form id="quickAdjustForm" class="quick-adjust-form">
+          <label>
+            <span>Métrica</span>
+            <select name="metric">
+              <option value="credits">Créditos empresariais</option>
+              <option value="cash">Caixa atual</option>
+              <option value="clients">Clientes</option>
+              <option value="reputation">Reputação</option>
+              <option value="productivity">Produtividade</option>
+              <option value="stock">Estoque</option>
+              <option value="organization">Organização</option>
+              <option value="innovation">Inovação</option>
+              <option value="xp">EXP</option>
+              <option value="operationalRisk">Risco operacional</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Valor (+ ou -)</span>
+            <input name="amount" type="number" step="1" value="10" />
+          </label>
+
+          <label class="span-2">
+            <span>Motivo</span>
+            <input name="reason" type="text" placeholder="Ex.: Entregou planilha organizada, ganhou reputação." />
+          </label>
+
+          <button class="btn span-2" type="submit">Aplicar ajuste e registrar histórico</button>
+        </form>
+      </section>
+
+      <section class="detail-section">
+        <div class="section-title">
+          <h2>Histórico de ajustes manuais</h2>
+          <p>Registro dos pontos adicionados ou removidos pelo professor.</p>
+        </div>
+        <div id="adminTransactionTimeline" class="timeline"></div>
+      </section>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="src/shared.js"></script>
+  <script src="src/admin.js"></script>
+</body>
+</html>

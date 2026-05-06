@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loja de Itens</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <header class="app-header detail-app-header">
+    <div class="brand-block">
+      <span class="eyebrow">Gestão Administrativa Gamificada</span>
+      <h1>Loja de Itens</h1>
+      <p>Compre recursos, equipe, estoque, tecnologia e perks para evoluir as empresas.</p>
+      <p class="access-hint">No modo aluno, a loja fica apenas em visualização.</p>
+    </div>
+    <nav class="main-nav">
+      <a class="nav-link" href="index.html">Resumo</a>
+      <a class="nav-link" href="admin.html">Painel do Professor</a>
+      <a class="nav-link active" href="shop.html">Loja</a>
+      <a class="nav-link" href="events.html">Eventos</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn secondary" id="btnReloadShop">Recarregar</button>
+      <button class="btn" id="btnExportState">Exportar estado</button>
+    </div>
+  </header>
+
+  <main class="layout shop-layout">
+    <section class="shop-sidebar panel">
+      <div class="section-title compact">
+        <h2>Empresa compradora</h2>
+        <p>A compra será controlada pelo professor.</p>
+      </div>
+
+      <label class="shop-field">
+        <span>Selecionar empresa</span>
+        <select id="companySelect"></select>
+      </label>
+
+      <div id="buyerCard" class="buyer-card"></div>
+
+      <div class="shop-rules">
+        <h3>Regras da loja</h3>
+        <p>Os itens são comprados com créditos empresariais. A compra adiciona efeitos à empresa e registra histórico automático.</p>
+        <p>Itens únicos só podem ser comprados uma vez por empresa.</p>
+      </div>
+    </section>
+
+    <section class="shop-main">
+      <section class="shop-filters panel">
+        <div class="section-title compact">
+          <h2>Filtros</h2>
+          <p>Filtre os itens por categoria, nível ou nome.</p>
+        </div>
+
+        <div class="filters-grid">
+          <label>
+            <span>Categoria</span>
+            <select id="categoryFilter">
+              <option value="all">Todas</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Nível</span>
+            <select id="levelFilter">
+              <option value="all">Todos</option>
+              <option value="1">Nível 1</option>
+              <option value="2">Nível 2</option>
+              <option value="3">Nível 3</option>
+              <option value="4">Nível 4</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Buscar item</span>
+            <input id="itemSearch" type="search" placeholder="Ex.: CRM, forno, RTX, Ferrari..." />
+          </label>
+        </div>
+      </section>
+
+      <section class="shop-summary">
+        <article class="summary-card">
+          <span>Itens disponíveis</span>
+          <strong id="availableItemsCount">0</strong>
+        </article>
+        <article class="summary-card">
+          <span>Créditos da empresa</span>
+          <strong id="buyerCredits">0</strong>
+        </article>
+        <article class="summary-card">
+          <span>Itens no inventário</span>
+          <strong id="inventoryCount">0</strong>
+        </article>
+      </section>
+
+      <section id="itemsGrid" class="items-grid"></section>
+
+      <section class="detail-section">
+        <div class="section-title">
+          <h2>Compras recentes</h2>
+          <p>Últimas compras registradas pelo professor.</p>
+        </div>
+        <div id="purchaseTimeline" class="timeline"></div>
+      </section>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="src/shared.js"></script>
+  <script src="src/shop.js"></script>
+</body>
+</html>
